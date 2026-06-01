@@ -1,0 +1,612 @@
+2026-06-01 11:30:01 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 11:30:01 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 11:30:01 | DEBUG    | bot.cli | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'qty': '0.01', 'price': None, 'stop_price': None}
+2026-06-01 11:30:01 | DEBUG    | bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-01 11:30:01 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=None stopPrice=None
+2026-06-01 11:30:01 | DEBUG    | bot.client | SIGNED POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1748762401423, 'signature': 'a3f8d92c1b4e7f65...'}
+2026-06-01 11:30:01 | DEBUG    | bot.client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.01&timestamp=1748762401423&signature=a3f8d92c1b4e7f65... → status 200 | body: {"orderId":4016865271,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"testbot_mkt_001","price":"0","avgPrice":"67843.50000","origQty":"0.01","executedQty":"0.01","cumQty":"0.01","cumQuote":"678.43500","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1748762401789}
+2026-06-01 11:30:01 | INFO     | bot.orders | Order placed successfully | orderId=4016865271 status=FILLED executedQty=0.01
+2026-06-01 11:30:02 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 11:30:02 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 11:30:02 | DEBUG    | bot.cli | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'qty': '0.01', 'price': '75000', 'stop_price': None}
+2026-06-01 11:30:02 | DEBUG    | bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 75000.0, 'timeInForce': 'GTC'}
+2026-06-01 11:30:02 | INFO     | bot.orders | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.01 price=75000.0 stopPrice=None
+2026-06-01 11:30:02 | DEBUG    | bot.client | SIGNED POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 75000.0, 'timeInForce': 'GTC', 'timestamp': 1748762402115, 'signature': 'b7c1e45f9d2a8b31...'}
+2026-06-01 11:30:02 | DEBUG    | bot.client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.01&price=75000.0&timeInForce=GTC&timestamp=1748762402115&signature=b7c1e45f9d2a8b31... → status 200 | body: {"orderId":4016865299,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"testbot_lmt_002","price":"75000","avgPrice":"0","origQty":"0.01","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1748762402388}
+2026-06-01 11:30:02 | INFO     | bot.orders | Order placed successfully | orderId=4016865299 status=NEW executedQty=0
+2026-06-01 11:30:05 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 11:30:05 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 11:30:05 | DEBUG    | bot.cli | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'qty': '0.01', 'price': None, 'stop_price': '60000'}
+2026-06-01 11:30:05 | DEBUG    | bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 60000.0}
+2026-06-01 11:30:05 | INFO     | bot.orders | Placing SELL STOP_MARKET order | symbol=BTCUSDT qty=0.01 price=None stopPrice=60000.0
+2026-06-01 11:30:05 | DEBUG    | bot.client | SIGNED POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 60000.0, 'timestamp': 1748762405209, 'signature': 'd9f2c71a3b6e8d45...'}
+2026-06-01 11:30:05 | DEBUG    | bot.client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=STOP_MARKET&quantity=0.01&stopPrice=60000.0&timestamp=1748762405209&signature=d9f2c71a3b6e8d45... → status 200 | body: {"orderId":4016865315,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"testbot_stop_003","price":"0","avgPrice":"0","origQty":"0.01","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"60000","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP_MARKET","updateTime":1748762405441}
+2026-06-01 11:30:05 | INFO     | bot.orders | Order placed successfully | orderId=4016865315 status=NEW executedQty=0
+2026-06-01 11:38:39 | DEBUG    | __main__ | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'qty': '0.01', 'price': None, 'stop_price': None}
+2026-06-01 11:38:39 | WARNING  | bot.client | BINANCE_API_KEY or BINANCE_API_SECRET is not set. Signed endpoints will fail.
+2026-06-01 11:38:39 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 11:38:39 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 11:41:21 | DEBUG    | __main__ | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'qty': '0.01', 'price': None, 'stop_price': None}
+2026-06-01 11:41:21 | WARNING  | bot.client | BINANCE_API_KEY or BINANCE_API_SECRET is not set. Signed endpoints will fail.
+2026-06-01 11:41:21 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 11:41:21 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 11:41:21 | ERROR    | __main__ | Validation error: A price is required for LIMIT orders. Use --price <value>.
+2026-06-01 11:56:47 | DEBUG    | __main__ | CLI invoked with args: {'command': 'ping'}
+2026-06-01 11:56:47 | WARNING  | bot.client | BINANCE_API_KEY or BINANCE_API_SECRET is not set. Signed endpoints will fail.
+2026-06-01 11:56:47 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 11:56:47 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 11:56:47 | DEBUG    | bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping params=None
+2026-06-01 11:57:02 | DEBUG    | bot.client | HTTP GET https://testnet.binancefuture.com/fapi/v1/ping → status 200 | body: {}
+2026-06-01 11:57:02 | DEBUG    | bot.client | Ping successful.
+2026-06-01 12:07:11 | DEBUG    | __main__ | CLI invoked with args: {'command': 'ping'}
+2026-06-01 12:07:11 | WARNING  | bot.client | BINANCE_API_KEY or BINANCE_API_SECRET is not set. Signed endpoints will fail.
+2026-06-01 12:07:11 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:07:11 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:07:11 | DEBUG    | bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping params=None
+2026-06-01 12:07:56 | WARNING  | bot.client | Ping failed: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Read timed out. (read timeout=15)
+2026-06-01 12:08:50 | DEBUG    | __main__ | CLI invoked with args: {'command': 'ping'}
+2026-06-01 12:08:50 | WARNING  | bot.client | BINANCE_API_KEY or BINANCE_API_SECRET is not set. Signed endpoints will fail.
+2026-06-01 12:08:50 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:08:50 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:08:50 | DEBUG    | bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping params=None
+2026-06-01 12:09:20 | DEBUG    | bot.client | HTTP GET https://testnet.binancefuture.com/fapi/v1/ping → status 200 | body: {}
+2026-06-01 12:09:20 | DEBUG    | bot.client | Ping successful.
+2026-06-01 12:12:57 | DEBUG    | __main__ | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'qty': '0.01', 'price': None, 'stop_price': None}
+2026-06-01 12:12:57 | WARNING  | bot.client | BINANCE_API_KEY or BINANCE_API_SECRET is not set. Signed endpoints will fail.
+2026-06-01 12:12:57 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:12:57 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:12:57 | DEBUG    | bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-01 12:12:57 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=None stopPrice=None
+2026-06-01 12:12:57 | DEBUG    | bot.client | SIGNED POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780296177690, 'signature': '8d7aa1facd0488d5ac014ee3f5ac79c493992336cd906156092256a04ef7862b'}
+2026-06-01 12:13:12 | ERROR    | bot.orders | Unexpected error while placing order.
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 517, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1075, in _create
+    self.do_handshake()
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1346, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:975: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 466, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\orders.py", line 130, in place_order
+    response: dict[str, Any] = self.client.signed_post(
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\client.py", line 149, in signed_post
+    resp = self._session.post(url, data=params, timeout=self.timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 637, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 690, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Read timed out. (read timeout=15)
+2026-06-01 12:13:12 | ERROR    | __main__ | Timeout while placing order.
+2026-06-01 12:13:23 | DEBUG    | __main__ | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'qty': '0.01', 'price': None, 'stop_price': None}
+2026-06-01 12:13:23 | WARNING  | bot.client | BINANCE_API_KEY or BINANCE_API_SECRET is not set. Signed endpoints will fail.
+2026-06-01 12:13:23 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:13:23 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:13:23 | DEBUG    | bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-01 12:13:23 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=None stopPrice=None
+2026-06-01 12:13:23 | DEBUG    | bot.client | SIGNED POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780296203450, 'signature': 'e1af756cd22679d5c06e13842ecb8a77496e5f9df9bf6bbf75bae06e7df29cf9'}
+2026-06-01 12:13:38 | ERROR    | bot.orders | Unexpected error while placing order.
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 517, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1075, in _create
+    self.do_handshake()
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1346, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:975: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 466, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\orders.py", line 130, in place_order
+    response: dict[str, Any] = self.client.signed_post(
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\client.py", line 149, in signed_post
+    resp = self._session.post(url, data=params, timeout=self.timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 637, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 690, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Read timed out. (read timeout=15)
+2026-06-01 12:13:38 | ERROR    | __main__ | Timeout while placing order.
+2026-06-01 12:13:42 | DEBUG    | __main__ | CLI invoked with args: {'command': 'ping'}
+2026-06-01 12:13:42 | WARNING  | bot.client | BINANCE_API_KEY or BINANCE_API_SECRET is not set. Signed endpoints will fail.
+2026-06-01 12:13:42 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:13:42 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:13:42 | DEBUG    | bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping params=None
+2026-06-01 12:13:42 | DEBUG    | bot.client | HTTP GET https://testnet.binancefuture.com/fapi/v1/ping → status 200 | body: {}
+2026-06-01 12:13:42 | DEBUG    | bot.client | Ping successful.
+2026-06-01 12:13:50 | DEBUG    | __main__ | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'qty': '0.01', 'price': None, 'stop_price': None}
+2026-06-01 12:13:50 | WARNING  | bot.client | BINANCE_API_KEY or BINANCE_API_SECRET is not set. Signed endpoints will fail.
+2026-06-01 12:13:50 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:13:50 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:13:50 | DEBUG    | bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-01 12:13:50 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=None stopPrice=None
+2026-06-01 12:13:50 | DEBUG    | bot.client | SIGNED POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780296230712, 'signature': 'e681dc4a867e08625c0c9416ae9dcd31ef8a45a9c967af81bb269f621db49237'}
+2026-06-01 12:13:51 | DEBUG    | bot.client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order → status 401 | body: {"code":-2014,"msg":"API-key format invalid."}
+2026-06-01 12:13:51 | ERROR    | bot.orders | API error while placing order.
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\orders.py", line 130, in place_order
+    response: dict[str, Any] = self.client.signed_post(
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\client.py", line 150, in signed_post
+    return self._handle_response(resp)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\client.py", line 114, in _handle_response
+    raise APIError(
+bot.client.APIError: [HTTP 401] Binance API error -2014: API-key format invalid.
+2026-06-01 12:13:51 | ERROR    | __main__ | APIError: [HTTP 401] Binance API error -2014: API-key format invalid.
+2026-06-01 12:14:14 | DEBUG    | __main__ | CLI invoked with args: {'command': 'ping'}
+2026-06-01 12:14:14 | WARNING  | bot.client | BINANCE_API_KEY or BINANCE_API_SECRET is not set. Signed endpoints will fail.
+2026-06-01 12:14:14 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:14:14 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:14:14 | DEBUG    | bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping params=None
+2026-06-01 12:14:15 | DEBUG    | bot.client | HTTP GET https://testnet.binancefuture.com/fapi/v1/ping → status 200 | body: {}
+2026-06-01 12:14:15 | DEBUG    | bot.client | Ping successful.
+2026-06-01 12:14:22 | DEBUG    | __main__ | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'qty': '0.01', 'price': None, 'stop_price': None}
+2026-06-01 12:14:22 | WARNING  | bot.client | BINANCE_API_KEY or BINANCE_API_SECRET is not set. Signed endpoints will fail.
+2026-06-01 12:14:22 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:14:22 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:14:22 | DEBUG    | bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-01 12:14:22 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=None stopPrice=None
+2026-06-01 12:14:22 | DEBUG    | bot.client | SIGNED POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780296262016, 'signature': '1118623ce284684149589e375a58251cf1a837d8f0026d159630ca8c7ecf7636'}
+2026-06-01 12:14:22 | DEBUG    | bot.client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order → status 401 | body: {"code":-2014,"msg":"API-key format invalid."}
+2026-06-01 12:14:22 | ERROR    | bot.orders | API error while placing order.
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\orders.py", line 130, in place_order
+    response: dict[str, Any] = self.client.signed_post(
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\client.py", line 150, in signed_post
+    return self._handle_response(resp)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\client.py", line 114, in _handle_response
+    raise APIError(
+bot.client.APIError: [HTTP 401] Binance API error -2014: API-key format invalid.
+2026-06-01 12:14:22 | ERROR    | __main__ | APIError: [HTTP 401] Binance API error -2014: API-key format invalid.
+2026-06-01 12:14:29 | DEBUG    | __main__ | CLI invoked with args: {'command': 'ping'}
+2026-06-01 12:14:29 | WARNING  | bot.client | BINANCE_API_KEY or BINANCE_API_SECRET is not set. Signed endpoints will fail.
+2026-06-01 12:14:29 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:14:29 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:14:29 | DEBUG    | bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping params=None
+2026-06-01 12:14:44 | WARNING  | bot.client | Ping failed: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Read timed out. (read timeout=15)
+2026-06-01 12:14:47 | DEBUG    | __main__ | CLI invoked with args: {'command': 'ping'}
+2026-06-01 12:14:47 | WARNING  | bot.client | BINANCE_API_KEY or BINANCE_API_SECRET is not set. Signed endpoints will fail.
+2026-06-01 12:14:47 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:14:47 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:14:47 | DEBUG    | bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping params=None
+2026-06-01 12:15:02 | DEBUG    | bot.client | HTTP GET https://testnet.binancefuture.com/fapi/v1/ping → status 200 | body: {}
+2026-06-01 12:15:02 | DEBUG    | bot.client | Ping successful.
+2026-06-01 12:15:07 | DEBUG    | __main__ | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'qty': '0.01', 'price': None, 'stop_price': None}
+2026-06-01 12:15:07 | WARNING  | bot.client | BINANCE_API_KEY or BINANCE_API_SECRET is not set. Signed endpoints will fail.
+2026-06-01 12:15:07 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:15:07 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:15:07 | DEBUG    | bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-01 12:15:07 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=None stopPrice=None
+2026-06-01 12:15:07 | DEBUG    | bot.client | SIGNED POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780296307233, 'signature': 'adb3ec3f3a2ffe48eca729f9d5c0b89eb6f51b4976fac75e61f0115766d0085d'}
+2026-06-01 12:15:22 | ERROR    | bot.orders | Unexpected error while placing order.
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 517, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1075, in _create
+    self.do_handshake()
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1346, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:975: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 466, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\orders.py", line 130, in place_order
+    response: dict[str, Any] = self.client.signed_post(
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\client.py", line 149, in signed_post
+    resp = self._session.post(url, data=params, timeout=self.timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 637, in post
+    return self.request("POST", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 690, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Read timed out. (read timeout=15)
+2026-06-01 12:15:22 | ERROR    | __main__ | Timeout while placing order.
+2026-06-01 12:15:29 | DEBUG    | __main__ | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'qty': '0.01', 'price': None, 'stop_price': None}
+2026-06-01 12:15:29 | WARNING  | bot.client | BINANCE_API_KEY or BINANCE_API_SECRET is not set. Signed endpoints will fail.
+2026-06-01 12:15:29 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:15:29 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:15:29 | DEBUG    | bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-01 12:15:29 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=None stopPrice=None
+2026-06-01 12:15:29 | DEBUG    | bot.client | SIGNED POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780296329324, 'signature': 'f2778f50eba80649c1ce5d508c377fa01e4b11a4d88baf98a98d7194bd5459d7'}
+2026-06-01 12:15:44 | DEBUG    | bot.client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order → status 401 | body: {"code":-2014,"msg":"API-key format invalid."}
+2026-06-01 12:15:44 | ERROR    | bot.orders | API error while placing order.
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\orders.py", line 130, in place_order
+    response: dict[str, Any] = self.client.signed_post(
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\client.py", line 150, in signed_post
+    return self._handle_response(resp)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\client.py", line 114, in _handle_response
+    raise APIError(
+bot.client.APIError: [HTTP 401] Binance API error -2014: API-key format invalid.
+2026-06-01 12:15:44 | ERROR    | __main__ | APIError: [HTTP 401] Binance API error -2014: API-key format invalid.
+2026-06-01 12:19:15 | DEBUG    | __main__ | CLI invoked with args: {'command': 'ping'}
+2026-06-01 12:19:15 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:19:15 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:19:15 | DEBUG    | bot.client | GET https://testnet.binancefuture.com/fapi/v1/ping params=None
+2026-06-01 12:19:45 | DEBUG    | bot.client | HTTP GET https://testnet.binancefuture.com/fapi/v1/ping → status 200 | body: {}
+2026-06-01 12:19:45 | DEBUG    | bot.client | Ping successful.
+2026-06-01 12:19:49 | DEBUG    | __main__ | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'qty': '0.01', 'price': None, 'stop_price': None}
+2026-06-01 12:19:49 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:19:49 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:19:49 | DEBUG    | bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-01 12:19:49 | INFO     | bot.orders | Placing BUY MARKET order | symbol=BTCUSDT qty=0.01 price=None stopPrice=None
+2026-06-01 12:19:49 | DEBUG    | bot.client | SIGNED POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780296589135, 'signature': '1e81190d04157e6e561a959ffbfc373fbbf116e37710a494df8d69b2f3e81999'}
+2026-06-01 12:19:49 | DEBUG    | bot.client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order → status 200 | body: {"orderId":13669979439,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"QVvyuf0W8qID2Ctn7lsrNn","price":"0.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1780296589684}
+2026-06-01 12:19:49 | INFO     | bot.orders | Order placed successfully | orderId=13669979439 status=NEW executedQty=0.0000
+2026-06-01 12:19:58 | DEBUG    | __main__ | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'qty': '0.01', 'price': None, 'stop_price': None}
+2026-06-01 12:19:58 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:19:58 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:19:58 | DEBUG    | bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 0.01}
+2026-06-01 12:19:58 | INFO     | bot.orders | Placing SELL MARKET order | symbol=BTCUSDT qty=0.01 price=None stopPrice=None
+2026-06-01 12:19:58 | DEBUG    | bot.client | SIGNED POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1780296598226, 'signature': 'afcb3bd1aec371c81f42430d014cbb30b502a6ef4969b2332fea71ede8d9b765'}
+2026-06-01 12:19:58 | DEBUG    | bot.client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order → status 200 | body: {"orderId":13669990269,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"Kc0W2BIS5xKgJgKwZsi3zK","price":"0.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1780296598772}
+2026-06-01 12:19:58 | INFO     | bot.orders | Order placed successfully | orderId=13669990269 status=NEW executedQty=0.0000
+2026-06-01 12:20:06 | DEBUG    | __main__ | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'qty': '0.01', 'price': '65000', 'stop_price': None}
+2026-06-01 12:20:06 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:20:06 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:20:06 | DEBUG    | bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 65000.0, 'timeInForce': 'GTC'}
+2026-06-01 12:20:06 | INFO     | bot.orders | Placing BUY LIMIT order | symbol=BTCUSDT qty=0.01 price=65000.0 stopPrice=None
+2026-06-01 12:20:06 | DEBUG    | bot.client | SIGNED POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.01, 'price': 65000.0, 'timeInForce': 'GTC', 'timestamp': 1780296606365, 'signature': '79152a07f6860820547056edbeae4fadd22dd02a7756cf18f7a01380619dbe9d'}
+2026-06-01 12:20:06 | DEBUG    | bot.client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order → status 200 | body: {"orderId":13670000339,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"9rq3Rf1fU0YsIbpHBrZVse","price":"65000.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1780296606888}
+2026-06-01 12:20:06 | INFO     | bot.orders | Order placed successfully | orderId=13670000339 status=NEW executedQty=0.0000
+2026-06-01 12:20:15 | DEBUG    | __main__ | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'qty': '0.01', 'price': '75000', 'stop_price': None}
+2026-06-01 12:20:15 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:20:15 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:20:15 | DEBUG    | bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 75000.0, 'timeInForce': 'GTC'}
+2026-06-01 12:20:15 | INFO     | bot.orders | Placing SELL LIMIT order | symbol=BTCUSDT qty=0.01 price=75000.0 stopPrice=None
+2026-06-01 12:20:15 | DEBUG    | bot.client | SIGNED POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 75000.0, 'timeInForce': 'GTC', 'timestamp': 1780296615023, 'signature': 'd2e8f5329194d7c4f0dcd82b7ff85f7f483fb1fa29372dbd4820be82ab2e1e6b'}
+2026-06-01 12:20:15 | DEBUG    | bot.client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order → status 200 | body: {"orderId":13670011235,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"UYYbfeM5VJRr03lQqTD5Z6","price":"75000.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updateTime":1780296615562}
+2026-06-01 12:20:15 | INFO     | bot.orders | Order placed successfully | orderId=13670011235 status=NEW executedQty=0.0000
+2026-06-01 12:20:23 | DEBUG    | __main__ | CLI invoked with args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'qty': '0.01', 'price': None, 'stop_price': '60000'}
+2026-06-01 12:20:23 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:20:23 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:20:24 | DEBUG    | bot.orders | Built order params: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 60000.0}
+2026-06-01 12:20:24 | INFO     | bot.orders | Placing SELL STOP_MARKET order | symbol=BTCUSDT qty=0.01 price=None stopPrice=60000.0
+2026-06-01 12:20:24 | DEBUG    | bot.client | SIGNED POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 60000.0, 'timestamp': 1780296624004, 'signature': 'c1917c654874189f126d1a4cd9b3e7017a5a65aee7ed2ff769af07c1f9b89ebe'}
+2026-06-01 12:20:54 | DEBUG    | bot.client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order → status 400 | body: {"code":-1021,"msg":"Timestamp for this request is outside of the recvWindow."}
+2026-06-01 12:20:54 | ERROR    | bot.orders | API error while placing order.
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\orders.py", line 130, in place_order
+    response: dict[str, Any] = self.client.signed_post(
+                               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\client.py", line 150, in signed_post
+    return self._handle_response(resp)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\client.py", line 114, in _handle_response
+    raise APIError(
+bot.client.APIError: [HTTP 400] Binance API error -1021: Timestamp for this request is outside of the recvWindow.
+2026-06-01 12:20:54 | ERROR    | __main__ | APIError: [HTTP 400] Binance API error -1021: Timestamp for this request is outside of the recvWindow.
+2026-06-01 12:20:59 | DEBUG    | __main__ | CLI invoked with args: {'command': 'status', 'symbol': 'BTCUSDT', 'order_id': 4016865271}
+2026-06-01 12:20:59 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:20:59 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:20:59 | INFO     | bot.orders | Querying order status | symbol=BTCUSDT orderId=4016865271
+2026-06-01 12:20:59 | DEBUG    | bot.client | SIGNED GET https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'orderId': 4016865271, 'timestamp': 1780296659159, 'signature': 'f689cb1582b60b8267c1022df56e19c739d378a0bcb996506ca05f0099c1b24c'}
+2026-06-01 12:21:14 | DEBUG    | bot.client | HTTP GET https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&orderId=4016865271&timestamp=1780296659159&signature=f689cb1582b60b8267c1022df56e19c739d378a0bcb996506ca05f0099c1b24c → status 400 | body: {"code":-1021,"msg":"Timestamp for this request is outside of the recvWindow."}
+2026-06-01 12:21:14 | ERROR    | bot.orders | API error while querying order status.
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\orders.py", line 166, in get_order_status
+    response: dict[str, Any] = self.client.signed_get(
+                               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\client.py", line 142, in signed_get
+    return self._handle_response(resp)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\client.py", line 114, in _handle_response
+    raise APIError(
+bot.client.APIError: [HTTP 400] Binance API error -1021: Timestamp for this request is outside of the recvWindow.
+2026-06-01 12:21:14 | ERROR    | __main__ | APIError in status query: [HTTP 400] Binance API error -1021: Timestamp for this request is outside of the recvWindow.
+2026-06-01 12:21:19 | DEBUG    | __main__ | CLI invoked with args: {'command': 'status', 'symbol': 'BTCUSDT', 'order_id': 4016865271}
+2026-06-01 12:21:19 | DEBUG    | bot.client | BinanceFuturesClient initialised. base_url=https://testnet.binancefuture.com
+2026-06-01 12:21:19 | DEBUG    | bot.orders | OrderManager initialised.
+2026-06-01 12:21:19 | INFO     | bot.orders | Querying order status | symbol=BTCUSDT orderId=4016865271
+2026-06-01 12:21:19 | DEBUG    | bot.client | SIGNED GET https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'orderId': 4016865271, 'timestamp': 1780296679847, 'signature': 'b89385413c71ec1d27a3ba6dd68e84ab96b71fabb304b86c9fad229fccc9087c'}
+2026-06-01 12:21:34 | ERROR    | bot.orders | Unexpected error while querying order.
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 517, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1075, in _create
+    self.do_handshake()
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1346, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:975: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 466, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\orders.py", line 166, in get_order_status
+    response: dict[str, Any] = self.client.signed_get(
+                               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\client.py", line 141, in signed_get
+    resp = self._session.get(url, params=params, timeout=self.timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 690, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Read timed out. (read timeout=15)
+2026-06-01 12:21:34 | ERROR    | __main__ | Unexpected error in cmd_status.
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 1093, in _validate_conn
+    conn.connect()
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 796, in connect
+    sock_and_verified = _ssl_wrap_socket_and_match_hostname(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connection.py", line 975, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 483, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\ssl_.py", line 527, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 517, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1075, in _create
+    self.do_handshake()
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\ssl.py", line 1346, in do_handshake
+    self._sslobj.do_handshake()
+TimeoutError: _ssl.c:975: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 841, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\retry.py", line 490, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\util\util.py", line 39, in reraise
+    raise value
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 466, in _make_request
+    self._raise_timeout(err=e, url=url, timeout_value=conn.timeout)
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\urllib3\connectionpool.py", line 367, in _raise_timeout
+    raise ReadTimeoutError(
+urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Read timed out. (read timeout=15)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\VIVEK\Desktop\trading_bot\cli.py", line 205, in cmd_status
+    result = manager.get_order_status(symbol, order_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\orders.py", line 166, in get_order_status
+    response: dict[str, Any] = self.client.signed_get(
+                               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\Desktop\trading_bot\bot\client.py", line 141, in signed_get
+    resp = self._session.get(url, params=params, timeout=self.timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 602, in get
+    return self.request("GET", url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\VIVEK\AppData\Local\Programs\Python\Python311\Lib\site-packages\requests\adapters.py", line 690, in send
+    raise ReadTimeout(e, request=request)
+requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Read timed out. (read timeout=15)
